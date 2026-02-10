@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nabil Barber - Peluquería en Parla</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="hero__tag">Peluquería en Parla</p>
+        <h1>Nabil Barber</h1>
+        <p class="hero__subtitle">Cortes modernos y clásicos con reserva fácil.</p>
+        <div class="hero__info">
+          <div>
+            <h3>Horario</h3>
+            <p>10:00 - 21:30</p>
+            <p class="hero__note">Martes cerrado para reservas</p>
+          </div>
+          <div>
+            <h3>Dirección</h3>
+            <p>Parla, Madrid</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="booking">
+        <div class="booking__card">
+          <h2>Reserva tu cita</h2>
+          <p class="booking__hint">Cada cita dura 35 minutos. Selecciona un horario disponible.</p>
+          <form id="booking-form">
+            <div class="field">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" placeholder="Tu nombre" required />
+            </div>
+            <div class="field">
+              <label for="phone">Teléfono</label>
+              <input id="phone" name="phone" type="tel" placeholder="Tu teléfono" required />
+            </div>
+            <div class="field">
+              <label for="date">Fecha</label>
+              <input id="date" name="date" type="date" required />
+            </div>
+            <div class="field">
+              <label for="time">Hora</label>
+              <select id="time" name="time" required></select>
+            </div>
+            <button type="submit">Confirmar reserva</button>
+            <p id="form-message" class="form-message" role="status"></p>
+          </form>
+        </div>
+
+        <div class="booking__card booking__card--secondary">
+          <h3>¿Necesitas descargar las reservas?</h3>
+          <p>Descarga el listado en CSV para abrirlo con Excel.</p>
+          <a class="download" href="/api/bookings.csv">Descargar reservas</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Nabil Barber. Parla, Madrid.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
